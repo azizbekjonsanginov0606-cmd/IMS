@@ -1,0 +1,17 @@
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.csproj.AssemblyReference.cache
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.AssemblyInfoInputs.cache
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.AssemblyInfo.cs
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.csproj.CoreCompileInputs.cache
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/bin/Debug/net10.0/IMS.Infrastructure.deps.json
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/bin/Debug/net10.0/IMS.Infrastructure.runtimeconfig.json
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/bin/Debug/net10.0/IMS.Infrastructure.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/bin/Debug/net10.0/IMS.Infrastructure.pdb
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/bin/Debug/net10.0/IMS.Domain.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/bin/Debug/net10.0/IMS.Domain.pdb
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infr.A6A27735.Up2Date
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/refint/IMS.Infrastructure.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.pdb
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/IMS.Infrastructure.genruntimeconfig.cache
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Infrastructure/obj/Debug/net10.0/ref/IMS.Infrastructure.dll

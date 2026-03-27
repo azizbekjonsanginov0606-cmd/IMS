@@ -1,0 +1,11 @@
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/bin/Debug/net10.0/IMS.Domain.deps.json
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/bin/Debug/net10.0/IMS.Domain.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/bin/Debug/net10.0/IMS.Domain.pdb
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/IMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/IMS.Domain.AssemblyInfoInputs.cache
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/IMS.Domain.AssemblyInfo.cs
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/IMS.Domain.csproj.CoreCompileInputs.cache
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/IMS.Domain.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/refint/IMS.Domain.dll
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/IMS.Domain.pdb
+/home/hacker/C##/kurci_C#.Net_WEB/IMS/IMS.Domain/obj/Debug/net10.0/ref/IMS.Domain.dll
